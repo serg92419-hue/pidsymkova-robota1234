@@ -1,0 +1,22 @@
+/* Add CSS styles for your web site here and use them in index.html. 
+Основні кольори
+зелений (#556b2f), світло-зелений (#8fbc8f), сірий (#666), білий (#fff).
+*/
+body {
+  margin: 0px;
+  font-family: Roboto;
+  color: #333;
+  background-color: #eaeaea;
+  font-size: 16px;
+}
+.section-main {
+  background-color: #556b2f;
+  padding: 40px 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section-main-logo {
+  width: 150px;
+
+}
